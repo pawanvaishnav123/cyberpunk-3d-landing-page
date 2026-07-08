@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NeuraCore AI | Evolve Beyond Human</title>
+    <meta name="description" content="Next-generation AI robotics company - The future belongs to intelligent machines and augmented humans" />
+    <meta property="og:image" content="https://bolt.new/static/og_default.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://bolt.new/static/og_default.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script type="module" crossorigin src="/assets/index-T3U9XwKt.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/three-Bj22YILV.js">
+    <link rel="modulepreload" crossorigin href="/assets/react-three-HRGHN76W.js">
+    <link rel="modulepreload" crossorigin href="/assets/framer-CUtA5Osz.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-B6U-M036.css">
+  </head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
